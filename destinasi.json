@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Pura Tanah Lot",
+    "location": "Tabanan, Bali",
+    "category": "Budaya",
+    "ticket_estimate": "Rp30.000"
+  },
+  {
+    "name": "Gunung Bromo",
+    "location": "Probolinggo, Jawa Timur",
+    "category": "Alam",
+    "ticket_estimate": "Rp29.000"
+  },
+  {
+    "name": "Pulau Padar",
+    "location": "Labuan Bajo, Nusa Tenggara Timur",
+    "category": "Pantai",
+    "ticket_estimate": "Rp5.000"
+  },
+  {
+    "name": "Raja Ampat",
+    "location": "Papua Barat Daya",
+    "category": "Pantai",
+    "ticket_estimate": "Rp500.000"
+  },
+  {
+    "name": "Kawasan Malioboro",
+    "location": "Yogyakarta, DI Yogyakarta",
+    "category": "Budaya",
+    "ticket_estimate": "Gratis"
+  }
+]
